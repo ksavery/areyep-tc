@@ -274,9 +274,15 @@ default) or over the whole level, as in DOS.
 
 The automap in textured mode (`am_textured`, in the engine's automap
 options) draws the floors and scenery sprites of the areas you've seen. Here
-it's End of Destiny's Entryway with the whole level revealed.
+it's End of Destiny's Entryway with the whole level revealed, in both modes.
 
-<p align="center"><img src="docs/images/automap-eod-entryway.png" alt="End of Destiny, Entryway: the whole level on the textured automap"></p>
+<table>
+<tr><th width="50%">Classic</th><th width="50%">Textured</th></tr>
+<tr>
+<td><img src="docs/images/automap-eod-entryway-classic.png" alt="End of Destiny, Entryway: the whole level on the classic automap"></td>
+<td><img src="docs/images/automap-eod-entryway.png" alt="End of Destiny, Entryway: the whole level on the textured automap"></td>
+</tr>
+</table>
 
 ## Development
 
