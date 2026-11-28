@@ -269,13 +269,6 @@ around them. With it off, the lighting is flat, as in the original.</td></tr>
 <tr><td colspan="2"><b>End of Destiny → Clouds</b>: drifting clouds over the
 star sky on End of Destiny's outdoor levels (from eod4sdl; off by default). Off shows the
 plain star sky.</td></tr>
-<tr><th>Traditional</th><th>Minimal</th></tr>
-<tr>
-<td><img src="docs/images/set-border-traditional.png" alt="Traditional screen border"></td>
-<td><img src="docs/images/set-border-minimal.png" alt="Minimal screen border"></td>
-</tr>
-<tr><td colspan="2"><b>Screen border style</b>: the stone border around the
-view, or none.</td></tr>
 </table>
 
 **End of Destiny → Snow**: End of Destiny's snowfall, as MCS wrote it, comes
