@@ -267,7 +267,7 @@ around them. With it off, the lighting is flat, as in the original.</td></tr>
 <td><img src="docs/images/set-clouds-off.png" alt="End of Destiny clouds off"></td>
 </tr>
 <tr><td colspan="2"><b>End of Destiny → Clouds</b>: drifting clouds over the
-star sky on End of Destiny's outdoor levels (from eod4sdl). Off shows the
+star sky on End of Destiny's outdoor levels (from eod4sdl; off by default). Off shows the
 plain star sky.</td></tr>
 <tr><th>Traditional</th><th>Minimal</th></tr>
 <tr>
