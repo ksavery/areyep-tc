@@ -12,9 +12,8 @@ the original 2001 maps, and the new maps from the 2011 SDL release.
 ## In the TC
 
 <table>
-<tr><td width="50%"><img src="../../images/tc-sr-superclone.gif" alt="The Superclone, taken down with the MCS Mk3"><br><sub>The Superclone, taken down with the MCS Mk3</sub></td><td width="50%"><img src="../../images/dos-sr-black-forest.png" alt="Black Forest, DOS original"><br><sub>Black Forest, DOS original</sub></td></tr>
-<tr><td width="50%"><img src="../../images/tc-sr-black-forest.png" alt="Black Forest, in the TC"><br><sub>Black Forest, in the TC</sub></td><td width="50%"><img src="../../images/set-flats-on.png" alt="Floor and ceiling textures (TC option)"><br><sub>Floor and ceiling textures (TC option)</sub></td></tr>
-<tr><td width="50%"><img src="../../images/set-dynlights-on.png" alt="Dynamic lights (TC option)"><br><sub>Dynamic lights (TC option)</sub></td></tr>
+<tr><td width="50%"><img src="../../images/dos-sr-black-forest.png" alt="Black Forest, DOS original"><br><sub>Black Forest, DOS original</sub></td><td width="50%"><img src="../../images/tc-sr-black-forest.png" alt="Black Forest, in the TC"><br><sub>Black Forest, in the TC</sub></td></tr>
+<tr><td width="50%"><img src="../../images/tc-sr-superclone.gif" alt="The Superclone, taken down with the MCS Mk3"><br><sub>The Superclone, taken down with the MCS Mk3</sub></td><td width="50%"><img src="../../images/set-flats-on.png" alt="Floor and ceiling textures (TC option)"><br><sub>Floor and ceiling textures (TC option)</sub></td></tr>
 </table>
 
 *The sections below are from [areyep.com](https://www.areyep.com/RIPandMCS-Spearres-Main.html), by AReyeP and MCS, reproduced for players of the TC port. Text and pictures are theirs.*
