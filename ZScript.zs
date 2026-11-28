@@ -3,6 +3,7 @@ version "5.0.0"
 // AReyeP & MCS's Spear Resurrection and End of Destiny, a mod for the Wolf3D TC.
 // It hooks into the TC through GameExtension (AReyePExtension).
 #include "Scripts/AReyeP/Games.zs"				// AReyeP game registry (extensions, families, map numbering)
+#include "Scripts/AReyeP/CampaignSaves.zs"
 #include "Scripts/AReyeP/Extension.zs"			// The TC's hooks: screens, rules and status bars per game
 #include "Scripts/AReyeP/DevProbe.zs"			// Dev-only state logging for headless runs
 #include "Scripts/AReyeP/SRActors.zs"			// Spear Resurrection actors

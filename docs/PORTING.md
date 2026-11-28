@@ -222,6 +222,19 @@ targeted comparison of the named tables and routines, not a byte-level audit
 of every EXE function. WFD therefore uses the TC's existing Wolf3D rules;
 no WFD-specific gameplay overrides are needed.
 
+## Saves
+
+AReyeP owns the campaign save policy in `Scripts/AReyeP/CampaignSaves.zs`.
+The save and load menus still show the campaign, map and times. Tagged saves
+from `areyep-dev` use the same title format and stay in the same campaign.
+Untagged saves from older builds remain visible. Native saves used by the
+engine are kept apart from the campaign autosaves shown in the menus.
+
+The TC's `GameExtension.HandleSaveAction` hook sends the bound quicksave
+key to AReyeP. The mod keeps four autosaves and four quicksaves per
+campaign. Manual saves and quicksaves in End of Destiny's Tournament!
+mode still spend a save. Quickload uses the engine's existing behavior.
+
 ## Dev setup
 
 - Engine: the TC targets ZScript 5.0 → **UZDoom 5.x** (AUR `uzdoom-bin`).

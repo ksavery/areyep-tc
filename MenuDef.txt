@@ -204,3 +204,14 @@ ListMenu "SaveGameMenu"
 
 	Class "AReyePSaveMenu"
 }
+
+ListMenu "LoadGameMenu"
+{
+	NetgameMessage "$LOADNET"
+
+	TopStrip 10
+	StripTitle 0, 0, "M_LoadGm"
+	Position 80, 65
+
+	Class "CampaignLoadMenu"
+}

@@ -215,7 +215,7 @@ class WDFlatsChange : CustomIntCVar
 // The TC's save menu, counting Tournament! saves (EoDTournament): with none
 // left it says so over the save screen and goes, as MCS's CP_SaveGame, and
 // each save made spends one
-class AReyePSaveMenu : ExtendedSaveMenu
+class AReyePSaveMenu : CampaignSaveMenu
 {
 	int refusal; // 1: to say so, 2: said, close when back
 

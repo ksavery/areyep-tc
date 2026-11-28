@@ -30,14 +30,6 @@ class AReyePExtension : GameExtension
 	override String DataSet(String ext) { return AReyePGame.Family(ext); }
 	override String Title(String ext) { return AReyePGame.Title(ext); }
 	override String HighScorePrefix(String game) { return AReyePGame.IsGame(game) ? "areyep_highscore_" .. game.MakeLower() .. "_" : ""; }
-	override String ShortTitle(String title)
-	{
-		static const String exts[] = { "SR1", "SR2", "EOD", "WFD" };
-		static const String labels[] = { "SR1", "SR2", "EoD", "WFD" };
-		for (int e = 0; e < 4; e++) { if (AReyePGame.Title(exts[e]) == title) { return labels[e]; } }
-
-		return "";
-	}
 	override int GameType(String ext) { return AReyePGame.Family(ext) == "WFD" ? 0 : 1; } // Wolf3D or Spear rules; tables come from the game's family
 	override int MapNumber(String ext, int slot) { return AReyePGame.MapNumber(ext, slot); }
 
@@ -409,8 +401,20 @@ class AReyePExtension : GameExtension
 
 	// MCS's games print nothing in play but End of Destiny's own messages (SR none
 	// at all): the TC's notification log stays off for them
+	override bool HandleSaveAction(String game, Name saveAction)
+	{
+		if (saveAction != 'quicksave' || gamestate != GS_LEVEL || multiplayer) { return false; }
+		if (AReyePGame.Tournament() && players[consoleplayer].health > 0)
+		{
+			if (!EoDTournament.CanSave()) { EoDTournament.NoSaves(); return true; }
+			EventHandler.SendNetworkEvent("eodspendsave");
+		}
+		return CampaignSavePolicy.QuickSave();
+	}
+
 	override bool ProcessNotify(String game, ClassicStatusBar sb, int printlevel, String outline)
 	{
+		if (CampaignSavePolicy.QuietNotification(outline)) { return true; }
 		if (!MCSLook(game)) { return false; }
 
 		String text = ZScriptTools.StripControlCodes(outline);

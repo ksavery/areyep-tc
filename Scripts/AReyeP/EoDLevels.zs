@@ -456,23 +456,4 @@ class EoDTournament : StaticEventHandler
 		Menu.StartMessage(NOSAVESLEFT, 1);
 	}
 
-	// The quicksave key: the TC's SaveInfo writes the save, after this has its turn
-	override bool InputProcess(InputEvent e)
-	{
-		if (e.Type != InputEvent.Type_KeyDown || gamestate != GS_LEVEL || multiplayer || !AReyePGame.Tournament()) { return false; }
-
-		int key1, key2;
-		[key1, key2] = Bindings.GetKeysForCommand("quicksave");
-		if (e.KeyScan != key1 && e.KeyScan != key2) { return false; }
-		if (players[consoleplayer].health <= 0) { return false; }
-
-		if (!CanSave())
-		{
-			NoSaves();
-			return true;
-		}
-
-		EventHandler.SendNetworkEvent("eodspendsave");
-		return false;
-	}
 }
