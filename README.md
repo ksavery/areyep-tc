@@ -207,20 +207,15 @@ and everything else still converts.
 
 <table>
 <tr>
-<td width="50%"><img src="docs/images/tc-sr-firefight.gif" alt="Spear Resurrection: machine gun against the guards"></td>
 <td width="50%"><img src="docs/images/tc-sr-superclone.gif" alt="Spear Resurrection: the Superclone against the MCS Mk3"></td>
+<td width="50%"><img src="docs/images/tc-eod-rockets.gif" alt="End of Destiny: rocket launcher at Estate Entry"></td>
 </tr>
 <tr>
-<td align="center"><sub>Spear Resurrection: guards in the Subterranean mines</sub></td>
 <td align="center"><sub>Spear Resurrection: the Superclone, against the MCS Mk3</sub></td>
-</tr>
-<tr>
-<td><img src="docs/images/tc-eod-rockets.gif" alt="End of Destiny: rocket launcher at Estate Entry"></td>
-<td><img src="docs/images/tc-eod-snow.gif" alt="End of Destiny: snow and clouds at Estate Entry"></td>
-</tr>
-<tr>
 <td align="center"><sub>End of Destiny: rockets at Estate Entry</sub></td>
-<td align="center"><sub>End of Destiny: snow and drifting clouds</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center"><img src="docs/images/tc-eod-snow.gif" alt="End of Destiny: snow and clouds at Estate Entry"><br><sub>End of Destiny: snow and drifting clouds</sub></td>
 </tr>
 </table>
 
@@ -277,17 +272,11 @@ default) or over the whole level, as in DOS.
 
 ### Automap
 
-With the automap set to textured (`am_textured`, in the engine's automap options), it shows the
-floors and the scenery sprites. Only the areas you've seen are drawn.
+The automap in textured mode (`am_textured`, in the engine's automap
+options) draws the floors and scenery sprites of the areas you've seen. Here
+it's End of Destiny's Entryway with the whole level revealed.
 
-<table>
-<tr><th width="50%">Classic</th><th width="50%">Textured</th></tr>
-<tr>
-<td><img src="docs/images/automap-classic.png" alt="Classic automap"></td>
-<td><img src="docs/images/automap-textured.png" alt="Textured automap"></td>
-</tr>
-<tr><td colspan="2"><img src="docs/images/automap-forest.png" alt="Textured automap in the Black Forest"></td></tr>
-</table>
+<p align="center"><img src="docs/images/automap-eod-entryway.png" alt="End of Destiny, Entryway: the whole level on the textured automap"></p>
 
 ## Development
 
