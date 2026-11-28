@@ -234,13 +234,7 @@ no WFD-specific gameplay overrides are needed.
   Loaded with `-file` (`tools/args.sh`). Don't rebuild it (or the packs) while a game is running.
 - `python3 tools/build.py [SUFFIX]` — pack the TC (`../Wolf3D-TC-3.0` or
   `$WOLF3D_TC`) into `run/Wolf3D-TC.ipk3` and this repo into `run/AReyeP.pk3`
-  (tests use the `-test` suffix, which `headless.sh`/`reportall.sh` build).
-- `tools/headless.sh SECS args…` — run the engine offscreen (SDL `offscreen`
-  driver + OpenGL); prints the filtered log. Useful args:
-  `+areyep_startmap GAMEMAPS.SR1:Black_Forest +map Level` (start a parsed map
-  directly; `_` for spaces), `+areyep_report 1` (log unmapped codes, undrawn
-  wall textures and spawned actors), `+areyep_probe 1` (state once a second).
-  Console `wait` doesn't work in this mode, so automated checks live in ZScript.
+  (tests use the `-test` suffix).
 - `tools/reportall.sh SR1` — report every map of a mapset → `run/report-SR1.txt`
   (codes, art, health per class, missing sprites, door slabs, player loadout).
 - `+areyep_switchtest 1` throws every EoD switch; `+areyep_summon "A,B"` lines
@@ -252,8 +246,6 @@ no WFD-specific gameplay overrides are needed.
   story screens (they pause the game otherwise), `+god` to watch longer.
 - `tools/shot.sh OUT.png SECS args…` — screenshot the test build in a gamescope
   window (kills the window afterwards; gamescope ignores SIGTERM).
-- Headless runs end by SIGTERM; UZDoom sometimes aborts in `exit()` then, which
-  shows up as a "uzdoom crashed" notification — harmless.
 - `python3 tools/codes.py LABEL MAPHEAD GAMEMAPS [first last]` — code histogram.
 - `python3 tools/sheet.py VSWAP walls|sprites out.png [--start --count]` — contact sheet.
 - Seen once: an engine segfault on the demo map (not reproducible in 3 reruns).

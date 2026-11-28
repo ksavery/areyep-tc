@@ -291,11 +291,8 @@ floors and the scenery sprites. Only the areas you've seen are drawn.
 
 ## Development
 
-The headless checks and screenshot tools in `tools/` are bash scripts for
-Linux: `tools/headless.sh` and `tools/reportall.sh` need `timeout` and
-`stdbuf` (coreutils); `tools/shot.sh` needs `gamescope`, `grim` and `hyprctl`
-(a Hyprland session); `tools/cases.py` needs `objdump`. Test builds use a
-`-test` suffix so they never replace the packs you play.
+`tools/cases.py` needs `objdump`. Test builds use a `-test` suffix so they
+never replace the packs you play.
 
 ## What's in this repo
 
@@ -303,8 +300,8 @@ Linux: `tools/headless.sh` and `tools/reportall.sh` need `timeout` and
   (`AReyePExtension` is the hook into the TC), the games' TileCodes and
   GraphicMaps tables under `Data/`, and its own MAPINFO, MENUDEF, LOCKDEFS
   and other definition files.
-- `tools/`: staging, asset conversion, building, and headless test runs
-  (test builds use a `-test` suffix: `tools/headless.sh`, `tools/shot.sh`).
+- `tools/`: staging, asset conversion and building (test builds use a
+  `-test` suffix).
 - `docs/`: [PORTING.md](docs/PORTING.md) covers how the port works, what's
   done and the roadmap.
 
