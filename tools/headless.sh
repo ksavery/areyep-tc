@@ -8,6 +8,10 @@
 # Console "wait" doesn't delay anything here (and in-level "screenshot"
 # never fires), so checks are done from ZScript (areyep_report) instead.
 set -u
+# Test runs are stopped by timeout with SIGKILL: SIGTERM makes the engine abort on
+# shutdown, which systemd-coredump records (and the desktop toasts). RLIMIT_CORE=1 also
+# tells the kernel to skip the core dump.
+ulimit -c 1
 root=$(cd "$(dirname "$0")/.." && pwd)
 secs=${1:-60}
 shift || true
@@ -17,7 +21,7 @@ cd "$root/run" || exit 1
 [ -n "${NOBUILD:-}" ] || python3 -I "$root/tools/build.py" -test >/dev/null || exit 1
 . "$root/tools/args.sh"
 areyep_args -test
-SDL_VIDEODRIVER=offscreen timeout -k 5 "$secs" stdbuf -o0 -e0 \
+SDL_VIDEODRIVER=offscreen timeout -s KILL "$secs" stdbuf -o0 -e0 \
 	uzdoom "${args[@]}" -nosound -stdout -config "$root/run/uzdoom-test.ini" \
 	+vid_preferbackend 0 "$@" </dev/null >log.txt 2>&1
 rc=$?
