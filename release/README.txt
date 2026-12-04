@@ -9,6 +9,7 @@ Everything is in this folder, including UZDoom for Windows. Nothing to
 install or build.
 
 Windows
+  Use the Windows download (UZDoom is included in the uzdoom folder).
   1. Extract the whole zip first (right-click > Extract All). It won't run
      from inside the zip. Extract it somewhere of your own, such as C:\Games
      or another drive, rather than C:\Program Files.
@@ -17,10 +18,9 @@ Windows
   then "Run anyway" (it does that for programs downloaded from the internet).
 
 Linux
-  Install UZDoom 5.x (your distro's package, or the AppImage from
-  https://github.com/UZDoom/UZDoom/releases), then run ./play.sh
-  (it uses uzdoom from PATH, or UZDOOM=/path/to/uzdoom ./play.sh).
-  The uzdoom folder here is the Windows build; Linux doesn't use it.
+  Use the Linux download: it includes the UZDoom 5.0.3 AppImage. Extract the
+  zip and run ./play.sh. Without FUSE the AppImage unpacks itself on each
+  start. To use another UZDoom: UZDOOM=/path/to/uzdoom ./play.sh.
 
 If it won't start
   play.bat tries again with OpenGL by itself if UZDoom stops while starting
