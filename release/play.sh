@@ -1,7 +1,13 @@
 #!/bin/bash
 # AReyeP TC: Spear Resurrection and End of Destiny on the Wolf3D TC.
-# Uses uzdoom from PATH (the bundled uzdoom folder is the Windows build), or $UZDOOM.
+# Uses $UZDOOM if set, else the UZDoom AppImage next to this file (the Linux
+# download), else uzdoom from PATH.
 cd "$(dirname "$(readlink -f "$0")")" || exit 1
+if [ -z "$UZDOOM" ] && [ -x ./UZDoom-x86_64.AppImage ]; then
+	UZDOOM=./UZDoom-x86_64.AppImage
+	# Without FUSE the AppImage can still run by unpacking itself on each start
+	[ -e /dev/fuse ] || export APPIMAGE_EXTRACT_AND_RUN=1
+fi
 # OpenAL Soft's own PipeWire backend can crash as UZDoom quits, before it has
 # saved its settings; its PulseAudio one (served by PipeWire too) doesn't
 export ALSOFT_DRIVERS=${ALSOFT_DRIVERS:-pulse}
