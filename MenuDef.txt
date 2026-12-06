@@ -21,7 +21,7 @@ ListMenu "GameMenu"
 	GameSelection "End of Destiny", "d", "GAME_EOD", "EOD"
 	GameSelection "Wolfendoom", "w", "GAME_WFD", "WFD"
 
-	Class "GameMenu"
+	Class "AReyePGameMenu" // Escape keeps the list up (Scripts/AReyeP/GameMenu.zs)
 }
 
 ListMenu "MainMenu"
